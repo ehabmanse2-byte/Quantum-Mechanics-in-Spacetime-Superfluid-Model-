@@ -78,7 +78,8 @@ jupyter lab
 
 Archived simulation repositories corresponding to the preceding trilogy under ORCID [0009-0009-4846-6188](https://orcid.org):
 
-1. **Paper I Simulation Suite:** Numerical codes and validation benchmarks for *"Space-time as a Unified Quantum Fluid Model for Dark Components, Quantum Phenomena, and Ordinary Matter: Theoretical Framework, Mathematical Appendix, and Empirical Benchmarks"* (Nov 2026) — Simulation Repository DOI: [`10.5281/zenodo.24452251`](https://doi.org)
+1. **Paper I Simulation Suite:** Numerical codes and validation benchmarks for *"Space-time as a Unified Quantum Fluid Model for Dark Components, Quantum Phenomena, and Ordinary Matter: Theoretical Framework, Mathematical Appendix, and Empirical Benchmarks"* (Nov 2026) — Simulation Repository DOI: [`10.5281/zenodo.24452251`]([https://doi.org](https://doi.org/10.5281/zenodo.24452251
+)
 2. **Paper II Simulation Suite:** Numerical codes and MCMC calibrations for *"First-Principles Quantum Hydrodynamics, Chiral Spin-2 Gravitons, Non-Linear Cyclic Nucleosynthesis, and Multi-Scale Empirical Calibration of the Cosmic Superfluid Crystallization Threshold ($\chi_{\text{crit}}$)"* (Nov 2026) — Simulation Repository DOI: [`10.5281/zenodo.24544856`](https://doi.org)
 3. **Paper III Simulation Suite:** Numerical codes and 3D spectral tomography solvers for *"Chiral Cosmic Circulation, Quantum Superfluid Graviton Wavefunctions, Orbital Precession Dynamics, 3D Inverse Spectral Tomography of the Closed Universe, and Resolution of Large-Scale Astrophysical Anomalies"* (Nov 2026) — Simulation Repository DOI: [`10.5281/zenodo.24803822`](https://doi.org)
 
