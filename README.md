@@ -4,6 +4,7 @@
 [![ORCID](https://shields.io)](https://orcid.org)
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![Python 3.10+](https://shields.io)](https://python.org)
+[![DOI](https://zenodo.org/badge/github/1500410894.svg)](https://doi.org/10.5281/zenodo.25349836)
 
 **Author:** Ehab Mohamed Abdel Gwad Manse  
 **ORCID:** [0009-0009-4846-6188](https://orcid.org)  
@@ -96,8 +97,8 @@ If you use these simulation codes or theoretical results in your research, pleas
   year         = {2026},
   month        = {December},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.24710000},
-  url          = {https://doi.org}
+  doi          = {10.5281/zenodo.25349838},
+  url          = {[https://doi.org](https://doi.org/10.5281/zenodo.25349836)}
 }
 ```
 
